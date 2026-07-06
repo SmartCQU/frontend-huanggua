@@ -1,0 +1,13 @@
+{
+  "name": "frontend-huanggua",
+  "version": "1.0.0",
+  "private": false,
+  "description": "3D cucumber field GLB asset and frontend integration examples.",
+  "type": "module",
+  "scripts": {
+    "preview": "python -m http.server 8017 --bind 127.0.0.1"
+  },
+  "dependencies": {
+    "@google/model-viewer": "^4.1.0"
+  }
+}
